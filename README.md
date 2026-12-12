@@ -1,64 +1,18 @@
 # Prashant Kalkoti
 
-Engineering Professional focused on system architecture, engineering excellence, and building scalable software systems.
+**Staff Backend Engineer | Distributed Systems, Multi-Client APIs & Cloud Architecture**
 
-
-My experience spans backend engineering, API design, distributed systems, and platform development. I am particularly interested in system architecture, engineering excellence, and the technical decisions that shape successful software platforms.
-
-## Areas of Focus
-
-* Backend Engineering
-* System Architecture
-* Distributed Systems
-* API Design & Integration
-* Platform Engineering
-* Scalability & Reliability
-* Security & Authentication
-* Spring and Spring Boot ecosystem
-* Cloud-Native Applications
-
-## Engineering Playbook
-
-A collection of architecture decisions, system design explorations, engineering patterns, and practical lessons from designing, building, and operating software systems at scale.
-
-This repository captures architectural decisions, engineering trade-offs, and implementation experiences across backend systems, platform development, and distributed architectures.
-
-Topics include:
-
-* Architecture Patterns
-* System Design
-* Distributed Systems
-* Reliability Engineering
-* API Design
-* Security
-* Data Management
-* Observability
-* Platform Engineering
-* Architecture Decision Records (ADRs)
-
-## Current Focus
-
-* Large-Scale System Design
-* Distributed Systems Architecture
-* Reliability and Operational Excellence
-* Platform Engineering
-* Technical Leadership
-* Engineering Best Practices
-
-## Featured Repositories
-
-### Engineering Playbook
-
-Architecture notes, system design studies, engineering patterns, and decision records.
-
-### Architecture Case Studies
-
-Real-world design challenges, trade-offs, and lessons learned from engineering projects.
-
-### System Design Notes
-
-Reference material covering scalability, reliability, performance, and distributed systems concepts.
+Backend engineer and architect with 17+ years of experience designing high-availability distributed systems, backward-compatible API platforms, and cloud-native services across marketplaces, retail, fintech, and telecom.
 
 ---
 
-> I believe effective software engineering is not only about implementation, but also about making sound technical decisions, understanding trade-offs, and enabling teams to deliver sustainable solutions at scale.
+## Core Focus & Stack
+
+- **Architecture & APIs:** Distributed systems, multi-client API design (REST / RPC / GraphQL), resilience patterns, and monolith-to-cloud migrations
+- **Backend & Data:** Java 21, Spring Boot, PostgreSQL, Redis, Kafka
+- **Cloud & Ops:** AWS (ECS/EKS, RDS, SQS/SNS), Terraform, observability, and zero-downtime delivery
+- **Current Exploration:** Spring AI, tenant-scoped semantic caching, fault-tolerant LLM gateways, and agentic engineering workflows
+
+---
+
+> *"Effective software engineering is not only about implementation, but also about making sound technical decisions, understanding trade-offs, and enabling teams to deliver sustainable solutions at scale."*
